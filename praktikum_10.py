@@ -12,6 +12,7 @@ class BinarySearchTree:
     def __init__(self):
         self.root = None
 
+
     # =====================================
     # TUGAS 1: INSERT
     # =====================================

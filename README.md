@@ -92,6 +92,7 @@ Klik gambar untuk membuka ukuran lebih besar.
 [![Hasil Tugas 1](screenshot/tugas%201.png)](screenshot/tugas%201.png)
 
 
+
 ---
 
 2. TUGAS 2: IMPLEMENTASI OPERASI PENGHAPUSAN (DELETE)

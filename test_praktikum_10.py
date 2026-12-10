@@ -23,6 +23,7 @@ class TestBSTAndAVL(unittest.TestCase):
     # PENGUJIAN INSERT DAN INORDER
     # =====================================
 
+
     def test_insert_and_inorder(self):
         """Menguji proses insert dan inorder traversal."""
 
