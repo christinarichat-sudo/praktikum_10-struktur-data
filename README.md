@@ -271,7 +271,9 @@ DOKUMENTASI SCREENSHOT TUGAS 4
 
 Klik gambar untuk membuka hasil Unit Testing.
 
-""Screenshot Unit Testing" (screenshot/test_praktikum_10.png)" (screenshot/test_praktikum_10.png)
+### Dokumentasi Screenshot Tugas 4
+
+[![Hasil Unit Testing](screenshot/test_praktikum_10.png)](screenshot/test_praktikum_10.png)
 
 ---
 
